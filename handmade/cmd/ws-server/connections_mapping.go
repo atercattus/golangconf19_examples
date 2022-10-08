@@ -1,8 +1,9 @@
 package main
 
 import (
-	"github.com/atercattus/golangconf19_examples/handmade/net"
 	"sync"
+
+	"github.com/atercattus/golangconf19_examples/handmade/net"
 )
 
 type (

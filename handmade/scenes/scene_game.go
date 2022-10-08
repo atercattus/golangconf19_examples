@@ -1,15 +1,16 @@
 package scenes
 
 import (
+	"math"
+	"strconv"
+	"syscall/js"
+	"time"
+
 	"github.com/atercattus/golangconf19_examples/handmade/events"
 	"github.com/atercattus/golangconf19_examples/handmade/net"
 	"github.com/atercattus/golangconf19_examples/handmade/objects"
 	"github.com/atercattus/golangconf19_examples/handmade/render"
 	"github.com/atercattus/golangconf19_examples/handmade/resources"
-	"math"
-	"strconv"
-	"syscall/js"
-	"time"
 )
 
 type (

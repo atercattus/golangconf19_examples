@@ -1,10 +1,11 @@
 package scenes
 
 import (
+	"math"
+
 	"github.com/atercattus/golangconf19_examples/handmade/objects"
 	"github.com/atercattus/golangconf19_examples/handmade/render"
 	"github.com/atercattus/golangconf19_examples/handmade/resources"
-	"math"
 )
 
 type (

@@ -1,9 +1,10 @@
 package render
 
 import (
+	"syscall/js"
+
 	"github.com/nuberu/webgl"
 	"github.com/nuberu/webgl/types"
-	"syscall/js"
 )
 
 type (

@@ -3,11 +3,12 @@
 package render
 
 import (
-	"github.com/nuberu/webgl"
-	"github.com/nuberu/webgl/types"
 	"strconv"
 	"syscall/js"
 	"time"
+
+	"github.com/nuberu/webgl"
+	"github.com/nuberu/webgl/types"
 )
 
 type (

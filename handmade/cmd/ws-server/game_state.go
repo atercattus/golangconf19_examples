@@ -2,11 +2,12 @@ package main
 
 import (
 	"fmt"
-	"github.com/atercattus/golangconf19_examples/handmade/events"
-	"github.com/atercattus/golangconf19_examples/handmade/net"
 	"log"
 	"sync"
 	"time"
+
+	"github.com/atercattus/golangconf19_examples/handmade/events"
+	"github.com/atercattus/golangconf19_examples/handmade/net"
 )
 
 type (

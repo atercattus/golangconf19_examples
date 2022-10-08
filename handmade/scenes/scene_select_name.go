@@ -1,12 +1,13 @@
 package scenes
 
 import (
+	"math"
+	"syscall/js"
+
 	"github.com/atercattus/golangconf19_examples/handmade/events"
 	"github.com/atercattus/golangconf19_examples/handmade/net"
 	"github.com/atercattus/golangconf19_examples/handmade/render"
 	"github.com/atercattus/golangconf19_examples/handmade/resources"
-	"math"
-	"syscall/js"
 )
 
 type (

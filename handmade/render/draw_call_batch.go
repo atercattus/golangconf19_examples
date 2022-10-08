@@ -1,9 +1,10 @@
 package render
 
 import (
+	"math"
+
 	"github.com/nuberu/webgl"
 	"github.com/nuberu/webgl/types"
-	"math"
 )
 
 type (

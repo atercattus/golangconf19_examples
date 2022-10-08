@@ -2,8 +2,9 @@ package events
 
 import (
 	"bytes"
-	"github.com/atercattus/golangconf19_examples/handmade/net"
 	"strconv"
+
+	"github.com/atercattus/golangconf19_examples/handmade/net"
 )
 
 type (

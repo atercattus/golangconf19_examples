@@ -2,14 +2,15 @@ package main
 
 import (
 	"context"
-	"github.com/atercattus/golangconf19_examples/handmade/net"
-	"github.com/atercattus/golangconf19_examples/handmade/render"
-	"github.com/atercattus/golangconf19_examples/handmade/scenes"
-	"github.com/nuberu/webgl"
 	"log"
 	"math/rand"
 	"syscall/js"
 	"time"
+
+	"github.com/atercattus/golangconf19_examples/handmade/net"
+	"github.com/atercattus/golangconf19_examples/handmade/render"
+	"github.com/atercattus/golangconf19_examples/handmade/scenes"
+	"github.com/nuberu/webgl"
 )
 
 var (

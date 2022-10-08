@@ -1,13 +1,14 @@
 package main
 
 import (
-	"github.com/atercattus/golangconf19_examples/handmade/events"
-	"github.com/atercattus/golangconf19_examples/handmade/net"
 	"log"
 	"sort"
 	"strings"
 	"sync"
 	"time"
+
+	"github.com/atercattus/golangconf19_examples/handmade/events"
+	"github.com/atercattus/golangconf19_examples/handmade/net"
 )
 
 type (

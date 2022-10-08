@@ -3,12 +3,13 @@ package main
 import (
 	"context"
 	"fmt"
-	"github.com/atercattus/golangconf19_examples/handmade/events"
-	"github.com/atercattus/golangconf19_examples/handmade/net"
-	"github.com/gorilla/websocket"
 	"log"
 	"net/http"
 	"time"
+
+	"github.com/atercattus/golangconf19_examples/handmade/events"
+	"github.com/atercattus/golangconf19_examples/handmade/net"
+	"github.com/gorilla/websocket"
 )
 
 type (
